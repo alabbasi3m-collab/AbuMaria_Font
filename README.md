@@ -1,3 +1,5 @@
+<img width="2136" height="2106" alt="5992" src="https://github.com/user-attachments/assets/d9168e84-583e-45d6-9188-2644f0b11b6e" />
+<img width="2136" height="3200" alt="5990" src="https://github.com/user-attachments/assets/546e941f-3ce9-43f7-b210-b50f02d44c81" />
 <div align="center">
 
 # 🍎 AbuMaria Font — iOS 26 Font & Emoji ✨
