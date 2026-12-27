@@ -9,9 +9,7 @@
 
 ---
 
-### 📸 معاينة الخط والإيموجي | Preview
 
-<img src="5990.jpg" width="320" alt="Font Preview" /> <img src="IMG_20261227_230408.jpg" width="320" alt="Emoji Preview" />
 
 </div>
 
