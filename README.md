@@ -11,9 +11,7 @@
 
 
 
-</div>
 
----
 
 ## 📥 التحميل والتثبيت | Download & Install
 1. 📦 حمّل أحدث إصدار من قسم **[Releases](https://github.com/alabbasi3m-collab/AbuMaria_Font/releases/latest)**.
